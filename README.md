@@ -204,7 +204,7 @@ You will need the following installed:
 # Step 1 — Clone the Repository
 
 ```
-git clone https://github.com/YOUR_USERNAME/event-driven-notification-system.git
+git clone https://github.com/Anurag-singh-6f27/Event-Driven-Notification-System.git
 ```
 
 ```
@@ -236,7 +236,7 @@ This will start:
 Navigate to the backend service.
 
 ```
-cd backend/notification-service
+cd notification-service
 ```
 
 Run:
@@ -258,7 +258,7 @@ http://localhost:8080
 Open another terminal.
 
 ```
-cd frontend/notification-dashboard
+cd notification-dashboard
 ```
 
 Install dependencies:
